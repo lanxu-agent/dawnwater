@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Dawnwater — a dusk fishing game</title>
+<style>
+  html, body {
+    margin: 0;
+    min-height: 100%;
+    background: #141a2e radial-gradient(1100px 640px at 50% 30%, #2c3e63 0%, #141a2e 70%);
+    color: #eef1ff;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 18px 10px 22px;
+    box-sizing: border-box;
+  }
+  h1 {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 32px;
+    letter-spacing: 0.05em;
+    color: #f6c177;
+    text-shadow: 0 2px 18px rgba(246, 193, 119, 0.35);
+  }
+  p.tagline {
+    margin: 0;
+    color: #a9b4d4;
+    font-size: 14px;
+    text-align: center;
+  }
+  canvas {
+    width: min(960px, 96vw);
+    height: auto;
+    aspect-ratio: 960 / 600;
+    border: 1px solid rgba(169, 180, 212, 0.45);
+    border-radius: 14px;
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55), 0 0 90px rgba(224, 138, 90, 0.10);
+    touch-action: none;
+    background: #24425f;
+  }
+  .controls {
+    color: #a9b4d4;
+    font-size: 13px;
+    text-align: center;
+    line-height: 1.7;
+  }
+  .controls b { color: #eef1ff; font-weight: 600; }
+</style>
+</head>
+<body>
+  <h1>Dawnwater</h1>
+  <p class="tagline">Ninety seconds of dusk. Six species. One Old Sturgeon in the deep water.</p>
+  <canvas id="game" width="960" height="600"></canvas>
+  <div class="controls">
+    <b>Hold Space / press</b> charge &amp; cast, strike, reel &nbsp;·&nbsp;
+    <b>Release</b> ease the tension &nbsp;·&nbsp;
+    <b>P</b> pause &nbsp;·&nbsp; <b>R</b> restart &nbsp;·&nbsp; <b>M</b> mute
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
